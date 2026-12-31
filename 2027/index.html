@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex">
+<title>2027 !!</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎄</text></svg>">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+
+<canvas id="gok" aria-hidden="true"></canvas>
+<canvas id="agac" role="img" aria-label="Filizlenip büyüyen süslü bir çam ağacı ve üstünde 2027 yazısı"></canvas>
+<button id="gec" class="hap" hidden>Geç</button>
+
+<button id="tohum" hidden><span></span>Tohuma dokun, uyansın</button>
+<button id="sesDugme" class="hap" aria-label="Sesi kapat">Ses açık</button>
+
+<button id="zarf" hidden aria-label="Zarfı aç">
+  <span class="z-golge"></span><span class="z-arka"></span><span class="z-kapak"></span><span class="z-on"></span>
+  <span class="z-muhur"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.400-7 10-7 10z"/></svg></span>
+  <span class="z-ipucu">Dokun ve aç</span>
+</button>
+
+<main id="mektup" hidden>
+  <article class="kagit"><p id="yazi"></p></article>
+  <nav id="hediyeler" aria-label="Sürprizler">
+    <button class="hediye h2" data-git="oyun"><i></i><b>Yeni Yıl Oyunu</b><small>Beni ne kadar tanıyorsun?</small></button>
+    <button class="hediye h3" data-git="daire"><i></i><b>Yılbaşı Dairemiz</b><small>İçeri gir, bilgisayarın başına otur</small></button>
+    <button class="hediye h4" data-git="ayicik"><i></i><b id="ayiAd">Kilitli Kutu</b><small id="ayiAlt">Oyunu kazanınca açılır</small></button>
+  </nav>
+</main>
+
+<section id="oyun" class="perde" hidden aria-label="Yeni Yıl Oyunu">
+  <button class="kapat" data-kapat aria-label="Kapat">✕</button>
+  <div class="oyun-ic">
+    <div class="ilerleme" id="ilerleme" aria-hidden="true"></div>
+    <div class="maskot-satir"><div id="maskot"></div><div class="balon" id="balon" aria-live="polite"></div></div>
+    <div id="soruAlan"></div>
+  </div>
+</section>
+
+<section id="ayicik" class="perde" hidden aria-label="Ayıcık">
+  <button class="kapat" data-kapat aria-label="Kapat">✕</button>
+  <div id="ayiAlan"></div>
+</section>
+
+<section id="ev" hidden aria-label="Yılbaşı dairesi">
+  <canvas id="evTuval"></canvas>
+  <div id="evYukle"><span>Kapı açılıyor…</span></div>
+  <button class="hap" id="evCik">Çık</button>
+  <div id="kalpSayac" hidden></div>
+  <div id="cubuk" aria-hidden="true"><span></span></div>
+  <button id="evIslem" hidden></button>
+  <p id="evIpucu"></p>
+  <div id="album" hidden><button class="kapat" id="albumKapat" aria-label="Kapat">✕</button><button id="albumGeri" aria-label="Önceki">‹</button><figure><img alt=""><figcaption></figcaption></figure><button id="albumIleri" aria-label="Sonraki">›</button></div>
+  <div id="ani" hidden><p></p><button class="hap">Kalbimde sakla</button></div>
+</section>
+
+<section id="oynatici" hidden aria-label="Video">
+  <video playsinline preload="metadata"></video>
+  <button class="kapat" id="videoKapat" aria-label="Videoyu kapat">✕</button>
+  <div class="kontrol"><button id="videoOynat" aria-label="Oynat veya duraklat">❚❚</button><input id="videoCubuk" type="range" min="0" max="1000" value="0" aria-label="Videoda ilerle"><span id="videoSure">0:00</span></div>
+</section>
+
+<script src="icerik.js?v=4"></script>
+<script src="ses.js?v=4"></script>
+<script src="acilis.js?v=4"></script>
+<script src="oyun.js?v=4"></script>
+</body>
+</html>
