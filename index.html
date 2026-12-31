@@ -180,6 +180,27 @@ button:hover{
   border-radius:20px;
   box-shadow:0 0 60px rgba(255,255,255,.25);
 }
+
+/* 2027 butonu */
+.container{ padding-bottom:104px; }
+.yil-btn{
+  position:fixed;
+  right:max(18px, env(safe-area-inset-right));
+  bottom:max(20px, env(safe-area-inset-bottom));
+  z-index:5;
+  padding:14px 26px;
+  border-radius:999px;
+  background:linear-gradient(45deg,#b3243a,#e0a63f);
+  color:#fff;
+  font-size:21px;
+  font-weight:900;
+  text-decoration:none;
+  animation:yilParla 1.8s ease-in-out infinite;
+}
+@keyframes yilParla{
+  0%,100%{ box-shadow:0 0 12px rgba(255,199,107,.45); transform:scale(1); }
+  50%{ box-shadow:0 0 34px rgba(255,199,107,.95); transform:scale(1.06); }
+}
 </style>
 </head>
 
@@ -224,6 +245,8 @@ button:hover{
     </div>
   </div>
 </div>
+
+<a class="yil-btn" href="2027/">2027 !!</a>
 
 <div id="mysteryOverlay">
   <img src="https://media.giphy.com/media/B2iRqHn0jvbTa/giphy.gif" alt="Love GIF">
